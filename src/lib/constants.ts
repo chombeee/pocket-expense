@@ -1,0 +1,182 @@
+import { CategoryId, CategoryInfo, AppSettings } from '../types';
+
+export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
+  food: {
+    id: 'food',
+    label: 'Food & Dining',
+    iconName: 'Utensils',
+    emoji: '🍜',
+    colorName: 'Orange',
+    colorHex: '#f97316',
+    bgLight: 'bg-orange-50',
+    bgDark: 'dark:bg-orange-950/40',
+    textLight: 'text-orange-600',
+    textDark: 'dark:text-orange-400',
+    borderLight: 'border-orange-200',
+    borderDark: 'dark:border-orange-900/60',
+    badgeBg: 'bg-orange-100 dark:bg-orange-900/50 text-orange-700 dark:text-orange-300'
+  },
+  transport: {
+    id: 'transport',
+    label: 'Transport',
+    iconName: 'Car',
+    emoji: '⛽',
+    colorName: 'Blue',
+    colorHex: '#3b82f6',
+    bgLight: 'bg-blue-50',
+    bgDark: 'dark:bg-blue-950/40',
+    textLight: 'text-blue-600',
+    textDark: 'dark:text-blue-400',
+    borderLight: 'border-blue-200',
+    borderDark: 'dark:border-blue-900/60',
+    badgeBg: 'bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300'
+  },
+  groceries: {
+    id: 'groceries',
+    label: 'Groceries',
+    iconName: 'ShoppingCart',
+    emoji: '🛒',
+    colorName: 'Green',
+    colorHex: '#10b981',
+    bgLight: 'bg-emerald-50',
+    bgDark: 'dark:bg-emerald-950/40',
+    textLight: 'text-emerald-600',
+    textDark: 'dark:text-emerald-400',
+    borderLight: 'border-emerald-200',
+    borderDark: 'dark:border-emerald-900/60',
+    badgeBg: 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300'
+  },
+  bills: {
+    id: 'bills',
+    label: 'Bills & Utilities',
+    iconName: 'Receipt',
+    emoji: '⚡',
+    colorName: 'Purple',
+    colorHex: '#a855f7',
+    bgLight: 'bg-purple-50',
+    bgDark: 'dark:bg-purple-950/40',
+    textLight: 'text-purple-600',
+    textDark: 'dark:text-purple-400',
+    borderLight: 'border-purple-200',
+    borderDark: 'dark:border-purple-900/60',
+    badgeBg: 'bg-purple-100 dark:bg-purple-900/50 text-purple-700 dark:text-purple-300'
+  },
+  shopping: {
+    id: 'shopping',
+    label: 'Shopping',
+    iconName: 'ShoppingBag',
+    emoji: '🛍️',
+    colorName: 'Pink',
+    colorHex: '#ec4899',
+    bgLight: 'bg-pink-50',
+    bgDark: 'dark:bg-pink-950/40',
+    textLight: 'text-pink-600',
+    textDark: 'dark:text-pink-400',
+    borderLight: 'border-pink-200',
+    borderDark: 'dark:border-pink-900/60',
+    badgeBg: 'bg-pink-100 dark:bg-pink-900/50 text-pink-700 dark:text-pink-300'
+  },
+  entertainment: {
+    id: 'entertainment',
+    label: 'Entertainment',
+    iconName: 'Gamepad2',
+    emoji: '🎮',
+    colorName: 'Indigo',
+    colorHex: '#6366f1',
+    bgLight: 'bg-indigo-50',
+    bgDark: 'dark:bg-indigo-950/40',
+    textLight: 'text-indigo-600',
+    textDark: 'dark:text-indigo-400',
+    borderLight: 'border-indigo-200',
+    borderDark: 'dark:border-indigo-900/60',
+    badgeBg: 'bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300'
+  },
+  health: {
+    id: 'health',
+    label: 'Health & Medical',
+    iconName: 'HeartPulse',
+    emoji: '💊',
+    colorName: 'Red',
+    colorHex: '#ef4444',
+    bgLight: 'bg-rose-50',
+    bgDark: 'dark:bg-rose-950/40',
+    textLight: 'text-rose-600',
+    textDark: 'dark:text-rose-400',
+    borderLight: 'border-rose-200',
+    borderDark: 'dark:border-rose-900/60',
+    badgeBg: 'bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300'
+  },
+  education: {
+    id: 'education',
+    label: 'Education',
+    iconName: 'GraduationCap',
+    emoji: '🎓',
+    colorName: 'Teal',
+    colorHex: '#14b8a6',
+    bgLight: 'bg-teal-50',
+    bgDark: 'dark:bg-teal-950/40',
+    textLight: 'text-teal-600',
+    textDark: 'dark:text-teal-400',
+    borderLight: 'border-teal-200',
+    borderDark: 'dark:border-teal-900/60',
+    badgeBg: 'bg-teal-100 dark:bg-teal-900/50 text-teal-700 dark:text-teal-300'
+  },
+  family: {
+    id: 'family',
+    label: 'Family',
+    iconName: 'Users',
+    emoji: '👨‍👩‍👧',
+    colorName: 'Yellow',
+    colorHex: '#eab308',
+    bgLight: 'bg-amber-50',
+    bgDark: 'dark:bg-amber-950/40',
+    textLight: 'text-amber-600',
+    textDark: 'dark:text-amber-400',
+    borderLight: 'border-amber-200',
+    borderDark: 'dark:border-amber-900/60',
+    badgeBg: 'bg-amber-100 dark:bg-amber-900/50 text-amber-700 dark:text-amber-300'
+  },
+  other: {
+    id: 'other',
+    label: 'Other',
+    iconName: 'MoreHorizontal',
+    emoji: '📁',
+    colorName: 'Gray',
+    colorHex: '#64748b',
+    bgLight: 'bg-slate-100',
+    bgDark: 'dark:bg-slate-800/60',
+    textLight: 'text-slate-600',
+    textDark: 'dark:text-slate-400',
+    borderLight: 'border-slate-200',
+    borderDark: 'dark:border-slate-700',
+    badgeBg: 'bg-slate-200 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300'
+  }
+};
+
+export const CATEGORY_LIST: CategoryInfo[] = Object.values(CATEGORIES);
+
+export const DEFAULT_SETTINGS: AppSettings = {
+  currency: 'RM',
+  currencyCode: 'MYR',
+  theme: 'system',
+  defaultMonthlyIncome: 3500,
+  defaultMonthlyBudget: 2500,
+  hasDemoData: true,
+  createdAt: new Date().toISOString(),
+  updatedAt: new Date().toISOString()
+};
+
+export const CURRENCY_OPTIONS = [
+  { label: 'Malaysian Ringgit (RM)', symbol: 'RM', code: 'MYR' },
+  { label: 'US Dollar ($)', symbol: '$', code: 'USD' },
+  { label: 'Euro (€)', symbol: '€', code: 'EUR' },
+  { label: 'British Pound (£)', symbol: '£', code: 'GBP' },
+  { label: 'Singapore Dollar (S$)', symbol: 'S$', code: 'SGD' },
+  { label: 'Indonesian Rupiah (Rp)', symbol: 'Rp', code: 'IDR' },
+  { label: 'Australian Dollar (A$)', symbol: 'A$', code: 'AUD' },
+  { label: 'Japanese Yen (¥)', symbol: '¥', code: 'JPY' },
+  { label: 'Philippine Peso (₱)', symbol: '₱', code: 'PHP' },
+  { label: 'Indian Rupee (₹)', symbol: '₹', code: 'INR' },
+  { label: 'Thai Baht (฿)', symbol: '฿', code: 'THB' },
+  { label: 'Canadian Dollar (C$)', symbol: 'C$', code: 'CAD' }
+];

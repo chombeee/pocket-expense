@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ecfdf5" stop-opacity="0.8" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#064e3b" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  
+  <!-- Rounded Base -->
+  <rect width="512" height="512" rx="120" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle decorative ring -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="4" stroke-dasharray="12 12" />
+  
+  <!-- Wallet / Pocket Shape -->
+  <g filter="url(#shadow)">
+    <!-- Pocket Body -->
+    <path d="M128 170 C128 150 144 134 164 134 L348 134 C368 134 384 150 384 170 L384 330 C384 366 354 394 318 394 L194 394 C158 394 128 366 128 330 Z" fill="#064e3b" opacity="0.35" />
+    <path d="M136 178 C136 158 152 142 172 142 L340 142 C360 142 376 158 376 178 L376 324 C376 358 348 384 314 384 L198 384 C164 384 136 358 136 324 Z" fill="url(#accentGrad)" />
+    
+    <!-- Top Arc Stitching -->
+    <path d="M160 210 Q256 260 352 210" fill="none" stroke="#10b981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Currency / Coin Badge in Pocket -->
+    <circle cx="256" cy="290" r="48" fill="#10b981" />
+    <!-- RM / Coin Motif -->
+    <path d="M240 274 L256 258 L272 274 M256 262 L256 318" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="290" r="38" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-dasharray="4 4" />
+  </g>
+</svg>

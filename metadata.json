@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Expense",
+  "description": "A modern, installable local-only personal expense tracker with offline support, smart budget management, and financial insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
